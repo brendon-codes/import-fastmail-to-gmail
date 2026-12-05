@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/dist/
+.clasp.json
+.clasprc.json
+*.zip
+*.eml
